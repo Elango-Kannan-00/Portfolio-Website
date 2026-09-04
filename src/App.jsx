@@ -195,7 +195,7 @@ function App() {
           title: "Top 500 in Niral Thiruizha 3.o",
           image: "/images/achievements/Co-Curriculars/logo.png",
           detail:
-            "Selected among the Top 500 teams in Niral Thiruvizha 3.0 and awarded ₹15,000 in prototype development funding for the NeerMai Valam Equitable rural water management project.",
+            "Selected among the Top 500 teams among 24000 ideas in Niral Thiruvizha 3.0 and awarded ₹15,000 in prototype development funding for the NeerMai Valam Equitable rural water management project.",
         },
       ],
     },
