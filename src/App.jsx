@@ -375,7 +375,7 @@ function App() {
     },
     {
       id: "awareness-corono-virus",
-      title: "YouTube Video Creation on Corono-Virus Awareness",
+      title: "YouTube Video Creation on Proper Hand Washing",
       image:
         "/images/achievements/Extra-Curriculars/Awareness and Creative Initiatives/corono-virus.png",
       detail:
