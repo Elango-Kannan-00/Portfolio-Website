@@ -105,21 +105,21 @@ function App() {
         },
         {
           id: "cert-industry-4",
-          title: "NPTEL Certification - Industry 4.0 (Elite)",
+          title: "NPTEL - Industry 4.0 (Elite)",
           image: "/images/achievements/Certifications/Industry 4.o.jpg",
           detail:
             "Successfully completed the NPTEL course, gaining foundational knowledge in smart manufacturing, automation, and IIoT technologies.",
         },
         {
           id: "cert-social-networks",
-          title: "NPTEL Certification - Social Networks (Elite)",
+          title: "NPTEL - Social Networks (Elite)",
           image: "/images/achievements/Certifications/Social Networks.jpg",
           detail:
             "Completed NPTEL certification and developed strong understanding of network analysis, graph theory, and real-world social network applications.",
         },
         {
           id: "cert-cloud-computing",
-          title: "HCL GUVI Certification - Introduction to Cloud Computing",
+          title: "HCL GUVI - Introduction to Cloud Computing",
           image:
             "/images/achievements/Certifications/Introduction to Cloud Computing.png",
           detail:
@@ -127,7 +127,7 @@ function App() {
         },
         {
           id: "cert-devops",
-          title: "HCL GUVI Certification - Fundamentals of DevOps",
+          title: "HCL GUVI - Fundamentals of DevOps",
           image:
             "/images/achievements/Certifications/Introduction to DevOps.png",
           detail:
@@ -135,14 +135,14 @@ function App() {
         },
         {
           id: "cert-mysql",
-          title: "Learnz Connect Certification - MySQL",
+          title: "Learnz Connect - MySQL",
           image: "/images/achievements/Certifications/MySQL.png",
           detail:
             "Completed LearnzConnect certification and developed strong understanding of MySQL basics.",
         },
         {
           id: "aifluency",
-          title: "AI Fluency: Framework and Foundations",
+          title: "Anthropic - AI Fluency: Framework and Foundations",
           image:
             "/images/achievements/Certifications/AI Fluency Framework and Foundations.jpg",
           detail:
