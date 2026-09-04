@@ -28,28 +28,32 @@ function App() {
   const projectsData = [
     {
       title: "ResolveR - Complaint Management System",
-      description: "A role-based Complaint Management System that streamlines campus grievance handling with dedicated Student, HOD, and Admin portals.",
+      description:
+        "A role-based Complaint Management System that streamlines campus grievance handling with dedicated Student, HOD, and Admin portals.",
       image: "/images/projects/resolver-logo.png",
       demoLink: "https://resolve-r-frontend.vercel.app/",
       githubLink: "https://github.com/Elango-Kannan-00/ResolveR-Backend.git",
     },
     {
       title: "NeerMai Valam - Equitable Rural Water Management System",
-      description: "An IoT-enabled Equitable water distribution and monitoring system that automates equitable rural water supply using the 55 LPCD standard.",
+      description:
+        "An IoT-enabled Equitable water distribution and monitoring system that automates equitable rural water supply using the 55 LPCD standard.",
       image: "/images/projects/logo.png",
       githubLink: "https://github.com/Elango-Kannan-00/NeerMai-Valam",
       singleAction: true,
     },
     {
       title: "Student Management System",
-      description: "A RESTful Student Management System that streamlines student record management with CRUD operations, validation, and database integration.",
+      description:
+        "A RESTful Student Management System that streamlines student record management with CRUD operations, validation, and database integration.",
       image: "/images/projects/student-management-system.png",
       githubLink: "https://github.com/Elango-Kannan-00/SMS-SpringBoot-Backend",
       singleAction: true,
     },
     {
       title: "Employee Management System",
-      description: "A Spring Boot-based Employee Management System that simplifies employee record management through secure CRUD operations and RESTful APIs.",
+      description:
+        "A Spring Boot-based Employee Management System that simplifies employee record management through secure CRUD operations and RESTful APIs.",
       image: "/images/projects/employee-management-system.webp",
       githubLink: "https://github.com/Elango-Kannan-00/EMS-SpringBoot-Backend",
       singleAction: true,
@@ -64,7 +68,8 @@ function App() {
     },
     {
       title: "SleepSentrix",
-      description: "An IoT-enabled smart ankle band that uses sensors like accelerometer, gyroscope, GPS, and camera to monitor movement and send real-time alerts to loved ones in case of emergencies.",
+      description:
+        "An IoT-enabled smart ankle band that uses sensors like accelerometer, gyroscope, GPS, and camera to monitor movement and send real-time alerts to loved ones in case of emergencies.",
       image: "/images/projects/sleepsentrix.png",
       demoLink: "#",
       githubLink: "https://github.com/Elango-Kannan-00/Sleep-Sentrix.git",
@@ -227,6 +232,13 @@ function App() {
           detail:
             "Delivered a technical talk during our college symposium workshop 'Code to Career' on the topics of Data Science, Data Engineering, Data Analytics, and LinkedIn Profile Management. Guided students on career pathways, required skillsets, and strategies to build a strong professional presence.",
         },
+        {
+          id: "linkedin-career",
+          title: "Technical Speaker - Career & LinkedIn",
+          image: "/images/achievements/Leadership/linkedin-career.jpg",
+          detail:
+            "Delivered a career guidance session for junior students, organized by the IEEE Computer Society Student Branch of our department. Shared insights on the importance of maintaining a strong LinkedIn profile, building an effective resume, and developing a professional presence, along with general guidance on career preparation and opportunities.",
+        },
       ],
     },
     {
@@ -367,7 +379,7 @@ function App() {
       image:
         "/images/achievements/Extra-Curriculars/Awareness and Creative Initiatives/corono-virus.png",
       detail:
-        "COVID-19 Awareness Video Initiative - Contributed to the creation of a YouTube awareness video promoting proper handwashing and safety measures during the Coronavirus pandemic.",
+        "Awareness Video Initiative - Contributed to the creation of a YouTube awareness video promoting proper handwashing and safety measures.",
     },
     {
       id: "awareness-reels",
@@ -634,16 +646,16 @@ function App() {
           </h1>
           <div className="mx-auto w-full max-w-[1000px] text-justify text-[1.25rem] leading-[1.7]">
             <p className="mb-6">
-              I am a final-year Computer Science Engineering student driven by a 
-              passion for building modern, user-centric applications. 
-              My journey began with Frontend Development and Java programming, 
-              and I am currently expanding my expertise into backend development 
-              with Spring Boot to become a Full Stack Java Developer. I enjoy 
-              turning ideas into real-world solutions through clean code, thoughtful 
-              design, and continuous learning. Beyond technical skills, I value 
-              leadership, collaboration, and lifelong growth, believing that the 
-              best software is created by teams that learn, innovate, and inspire 
-              together.
+              I am a final-year Computer Science Engineering student driven by a
+              passion for building modern, user-centric applications. My journey
+              began with Frontend Development and Java programming, and I am
+              currently expanding my expertise into backend development with
+              Spring Boot to become a Full Stack Java Developer. I enjoy turning
+              ideas into real-world solutions through clean code, thoughtful
+              design, and continuous learning. Beyond technical skills, I value
+              leadership, collaboration, and lifelong growth, believing that the
+              best software is created by teams that learn, innovate, and
+              inspire together.
             </p>
 
             <div className="about-columns grid w-full grid-cols-1 gap-14 lg:grid-cols-2 lg:gap-16">
@@ -728,13 +740,15 @@ function App() {
                       <span className="mt-1 inline-flex shrink-0 items-center justify-center text-[color:var(--heading)]">
                         <Trophy size={16} />
                       </span>
-                      <span>Ranked 3rd in school with 78% in  Grade 11.</span>
+                      <span>Ranked 3rd in school with 78% in Grade 11.</span>
                     </li>
                     <li className="flex items-start gap-2 leading-7">
                       <span className="mt-1 inline-flex shrink-0 items-center justify-center text-[color:var(--heading)]">
                         <Trophy size={16} />
                       </span>
-                      <span>Maintaining a CGPA of 8.888 / 10 across 6 semesters.</span>
+                      <span>
+                        Maintaining a CGPA of 8.888 / 10 across 6 semesters.
+                      </span>
                     </li>
                     <li className="flex items-start gap-2 leading-7">
                       <span className="mt-1 inline-flex shrink-0 items-center justify-center text-[color:var(--heading)]">
@@ -779,12 +793,13 @@ function App() {
             </div>
           </div>
         </section>
-
       </section>
 
       {/* SECTION 3: SKILLS */}
       <section id="skills" className="section">
-        <h2 className="section-title about-main-title">Techstacks I Work With!</h2>
+        <h2 className="section-title about-main-title">
+          Techstacks I Work With!
+        </h2>
         <div className="skills-layout">
           {skillSections.map((group) => (
             <div key={group.title} className="skills-group">
