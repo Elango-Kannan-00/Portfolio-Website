@@ -27,6 +27,14 @@ function App() {
 
   const projectsData = [
     {
+      title: "Expense Tracker",
+      description:
+        "A full-stack expense management application built with React, Spring Boot, PostgreSQL, and secure server-side sessions for account-based expense tracking, summaries, and charts.",
+      image: "/images/projects/expense-tracker.png",
+      githubLink: "https://github.com/Elango-Kannan-00/Expense-Tracker.git",
+      singleAction: true,
+    },
+    {
       title: "ResolveR - Complaint Management System",
       description:
         "A role-based Complaint Management System that streamlines campus grievance handling with dedicated Student, HOD, and Admin portals.",
@@ -196,6 +204,14 @@ function App() {
           image: "/images/achievements/Co-Curriculars/logo.png",
           detail:
             "Selected among the Top 500 teams among 24000 ideas in Niral Thiruvizha 3.0 and awarded ₹15,000 in prototype development funding for the NeerMai Valam Equitable rural water management project.",
+        },
+        {
+          id: "co-apj-abdul-kalam-award",
+          title: "Dr. APJ Abdul Kalam Award - Best Engineering Student",
+          image:
+            "/images/achievements/Co-Curriculars/Dr. APJ Abdul Kalam award photo.jpg",
+          detail:
+            "Honoured with the Dr. APJ Abdul Kalam Award for Best Engineering Student for outstanding academic performance and achievement.",
         },
       ],
     },
@@ -887,7 +903,11 @@ function App() {
                   <div key={achievement.id} className="achievement-card">
                     <div className="achievement-image-wrap">
                       <img
-                        className="achievement-image"
+                        className={`achievement-image${
+                          achievement.id === "co-apj-abdul-kalam-award"
+                            ? " achievement-image--top"
+                            : ""
+                        }`}
                         src={achievement.image}
                         alt={achievement.title}
                       />

@@ -436,6 +436,10 @@
     @apply w-full h-full object-cover;
   }
 
+  .achievement-image--top {
+    object-position: center top;
+  }
+
   .achievement-content {
     min-height: 220px;
     @apply p-6 text-left flex flex-col flex-1;
